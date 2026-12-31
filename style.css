@@ -1,0 +1,398 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: #172554;
+    color: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.navbar a:hover {
+    color: #93c5fd;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HALAMAN */
+.halaman {
+    display: none;
+    min-height: 80vh;
+    padding: 55px 7%;
+}
+
+.halaman.aktif {
+    display: block;
+}
+
+/* BERANDA */
+.hero {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 65px 40px;
+    border-radius: 18px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+}
+
+.hero button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    color: #172554;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #dbeafe;
+}
+
+.beranda-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.info-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.info-box h2 {
+    color: #1e40af;
+    margin-bottom: 12px;
+}
+
+.info-box li {
+    margin-left: 20px;
+    margin-bottom: 7px;
+}
+
+/* JUDUL */
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading h1 {
+    color: #172554;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+/* MATERI */
+.materi-layout {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 25px;
+}
+
+.materi-menu,
+.materi-content {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.materi-menu h3 {
+    margin-bottom: 15px;
+    color: #172554;
+}
+
+.materi-menu button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #dbeafe;
+    border-radius: 7px;
+    background: #eff6ff;
+    color: #1e40af;
+    text-align: left;
+    cursor: pointer;
+}
+
+.materi-menu button:hover {
+    background: #dbeafe;
+}
+
+.materi-content h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+#tampilanPDF {
+    width: 100%;
+    height: 650px;
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+}
+
+.materi-kosong {
+    padding: 40px 15px;
+    text-align: center;
+    background: #f8fafc;
+    border-radius: 8px;
+    color: #64748b;
+}
+
+/* SIMULASI */
+.simulasi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.simulasi-grid button {
+    padding: 18px 10px;
+    border: none;
+    border-radius: 10px;
+    background: #1e40af;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.simulasi-grid button:hover {
+    background: #2563eb;
+}
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.simulasi-awal {
+    text-align: center;
+    padding: 35px 10px;
+    color: #64748b;
+}
+
+.panel input,
+.panel select {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin: 8px 5px 8px 0;
+    max-width: 100%;
+}
+
+.panel button {
+    padding: 10px 16px;
+    margin: 5px 3px;
+    border: none;
+    border-radius: 6px;
+    background: #1e40af;
+    color: white;
+    cursor: pointer;
+}
+
+.panel button:hover {
+    background: #2563eb;
+}
+
+.panel button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.hasil-simulasi {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eff6ff;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.kotak-angka {
+    display: inline-flex;
+    width: 45px;
+    height: 45px;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+    border: 2px solid #2563eb;
+    border-radius: 7px;
+    background: #dbeafe;
+    color: #172554;
+    font-weight: bold;
+}
+
+.kotak-angka.aktif {
+    background: #facc15;
+    border-color: #ca8a04;
+}
+
+.kotak-angka.selesai {
+    background: #86efac;
+    border-color: #16a34a;
+}
+
+/* TUGAS KELOMPOK */
+.task-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.task-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.task-card h3 {
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+/* ANGGOTA */
+.anggota-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.anggota-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.anggota-card h3 {
+    color: #172554;
+    margin-bottom: 5px;
+}
+
+/* FOOTER */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    .navbar ul.terbuka {
+        display: flex;
+    }
+
+    .halaman {
+        padding: 35px 5%;
+    }
+
+    .hero {
+        padding: 45px 20px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .beranda-info,
+    .materi-layout,
+    .task-grid,
+    .anggota-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .simulasi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #tampilanPDF {
+        height: 500px;
+    }
+}
+
+@media (max-width: 400px) {
+    .simulasi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 23px;
+    }
+}

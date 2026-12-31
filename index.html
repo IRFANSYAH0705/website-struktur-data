@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Data | Media Pembelajaran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo" onclick="buka('beranda')">
+            STRUKTUR<span>DATA.</span>
+        </a>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <ul id="navMenu">
+            <li><a href="#" onclick="buka('beranda')">Beranda</a></li>
+            <li><a href="#" onclick="buka('materi')">Materi</a></li>
+            <li><a href="#" onclick="buka('simulasi')">Simulasi</a></li>
+            <li><a href="#" onclick="buka('tugas')">Tugas Kelompok</a></li>
+            <li><a href="#" onclick="buka('anggota')">Anggota</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- BERANDA -->
+    <section id="beranda" class="halaman aktif">
+
+        <div class="hero">
+            <small>WEBSITE PEMBELAJARAN</small>
+
+            <h1>
+                Selamat Datang di<br>
+                Website <span>Struktur Data</span>
+            </h1>
+
+            <p>
+                Media pembelajaran Struktur Data yang berisi
+                materi praktikum, tugas kelompok, dan simulasi
+                interaktif.
+            </p>
+
+            <button onclick="buka('materi')">
+                Jelajahi Materi →
+            </button>
+        </div>
+
+        <div class="beranda-info">
+            <div class="info-box">
+                <h2>Daftar Materi Struktur Data</h2>
+                <ol>
+                    <li>Binary Tree</li>
+                    <li>Binary Search</li>
+                    <li>Delimiter Matching Infix Prefix Postfix</li>
+                    <li>Graph dan Graph Traversal</li>
+                    <li>Linked List</li>
+                    <li>Quick Sort dan Merge Sort</li>
+                    <li>Sorting</li>
+                    <li>Stack, Queue, Deque</li>
+                </ol>
+            </div>
+
+            <div class="info-box">
+                <h2>Anggota Kelompok</h2>
+                <ol>
+                    <li>Muhammad Irfansyah</li>
+                    <li>Odipusman Laia</li>
+                    <li>Delta Cordians Telaumbanua</li>
+                    <li>Erlangga Setiawan Tohpati</li>
+                </ol>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- MATERI -->
+    <section id="materi" class="halaman">
+
+        <div class="heading">
+            <small>PEMBELAJARAN</small>
+            <h1>Materi Struktur Data</h1>
+            <p>Pilih materi untuk melihat isi resume dan implementasi.</p>
+        </div>
+
+        <div class="materi-layout">
+
+            <aside class="materi-menu">
+                <h3>Daftar Materi</h3>
+                <div id="daftarMateri"></div>
+            </aside>
+
+            <div class="materi-content">
+                <div id="judulMateri">
+                    <h2>Selamat Belajar</h2>
+                    <p>Pilih salah satu materi di sebelah kiri.</p>
+                </div>
+
+                <div id="tampilanPDF">
+                    <div class="materi-kosong">
+                        <h3>Materi Struktur Data</h3>
+                        <p>Pilih materi untuk melihat seluruh isi PDF.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SIMULASI -->
+    <section id="simulasi" class="halaman">
+
+        <div class="heading">
+            <small>PRAKTIKUM</small>
+            <h1>Simulasi Struktur Data</h1>
+            <p>
+                Pelajari cara kerja algoritma melalui simulasi
+                langkah demi langkah.
+            </p>
+        </div>
+
+        <div class="simulasi-grid">
+
+            <button onclick="pilihSimulasi('sorting')">
+                <span>01</span>
+                <h3>Sorting</h3>
+                <p>Pengurutan data</p>
+            </button>
+
+            <button onclick="pilihSimulasi('searching')">
+                <span>02</span>
+                <h3>Searching</h3>
+                <p>Pencarian data</p>
+            </button>
+
+            <button onclick="pilihSimulasi('hashing')">
+                <span>03</span>
+                <h3>Hashing</h3>
+                <p>Penyimpanan data</p>
+            </button>
+
+            <button onclick="pilihSimulasi('bst')">
+                <span>04</span>
+                <h3>Binary Search Tree</h3>
+                <p>Pohon pencarian</p>
+            </button>
+
+        </div>
+
+        <div id="areaSimulasi" class="panel">
+            <div class="simulasi-awal">
+                <h2>Mulai Simulasi</h2>
+                <p>Pilih salah satu simulasi di atas.</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- TUGAS KELOMPOK -->
+    <section id="tugas" class="halaman">
+
+        <div class="heading">
+            <small>LAPORAN KELOMPOK</small>
+            <h1>Tugas Struktur Data</h1>
+            <p>Dokumentasi tugas kelompok.</p>
+        </div>
+
+        <div class="task-grid">
+
+            <article class="panel">
+                <h2>Permainan Menara Hanoi</h2>
+                <p><b>Implementasi:</b> Stack</p>
+                <p>
+                    Permainan Menara Hanoi merupakan permainan
+                    memindahkan cakram dari tiang asal ke tiang
+                    tujuan dengan bantuan satu tiang lainnya.
+                </p>
+            </article>
+
+            <article class="panel">
+                <h2>Simulasi Antrian Kasir</h2>
+                <p><b>Implementasi:</b> Queue</p>
+                <p>
+                    Pelanggan dilayani berdasarkan urutan
+                    kedatangan menggunakan prinsip FIFO.
+                </p>
+            </article>
+
+            <article class="panel">
+                <h2>Antrian Ganda Rumah Sakit</h2>
+                <p><b>Implementasi:</b> Dua Queue</p>
+                <p>
+                    Antrian dibagi menjadi pasien umum
+                    dan pasien prioritas.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- ANGGOTA -->
+    <section id="anggota" class="halaman">
+
+        <div class="heading">
+            <small>TIM KAMI</small>
+            <h1>Anggota Kelompok</h1>
+        </div>
+
+        <div class="anggota-grid">
+
+            <article class="panel">
+                <h3>Muhammad Irfansyah</h3>
+                <p>250411100016</p>
+            </article>
+
+            <article class="panel">
+                <h3>Odipusman Laia</h3>
+                <p>250411100094</p>
+            </article>
+
+            <article class="panel">
+                <h3>Delta Cordians Telaumbanua</h3>
+                <p>250411100085</p>
+            </article>
+
+            <article class="panel">
+                <h3>Erlangga Setiawan Tohpati</h3>
+                <p>250411100140</p>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 Website Struktur Data
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
